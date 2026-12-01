@@ -42,16 +42,10 @@ body {
   font-size: 20px;
   letter-spacing: -0.5px;
   display: inline-flex;
-  align-items: baseline;
-  gap: 2px;
+  align-items: center;
+  gap: 8px;
 }
-.wordmark .dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  display: inline-block;
-}
+.wordmark img { display: block; width: 20px; height: 20px; }
 
 /* Buttons & inputs */
 .btn {
